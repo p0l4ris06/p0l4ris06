@@ -1,64 +1,27 @@
-<!-- Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=p0l4ris06&fontSize=70&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Open%20Source&descAlignY=58&color=0:090979,100:00d4ff&fontColor=ffffff" />
-</div>
+# Local-first software · Knowledge tooling · Data integration
 
-<h2 align="center">Hi, I'm p0l4ris06 👋</h2>
+I build practical software that helps people keep, find, and use information. My work focuses on local-first knowledge tools, structured research workflows, and reliable integrations between real-world data sources.
 
-<p align="center">
-  Building useful things, learning constantly, and turning ideas into code.<br>
-  I enjoy clean solutions, practical tooling, and open-source collaboration.
-</p>
+## Focus
 
-<p align="center">
-  <a href="https://github.com/p0l4ris06?tab=followers">
-    <img src="https://img.shields.io/github/followers/p0l4ris06?style=for-the-badge&logo=github&label=Followers&color=0A66C2" alt="GitHub followers" />
-  </a>
-  <a href="https://github.com/p0l4ris06?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Repos-Explore-181717?style=for-the-badge&logo=github" alt="Repositories" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=p0l4ris06&style=for-the-badge&color=blue" alt="Profile views" />
-</p>
+- **Local-first knowledge software** — useful tools that keep personal data on the user's own computer.
+- **Knowledge workflows** — organise notes, connect ideas, and ground research in source material.
+- **Practical data integration** — bring APIs and external datasets together with clear, useful results.
 
-## 🚀 What I'm About
+## Featured projects
 
-- 💻 Building projects and experimenting with new technologies
-- 🌱 Always learning and improving
-- 🤝 Open to interesting ideas, collaboration, and open-source work
-- 🎯 Focused on code that is clear, dependable, and useful
+| Project | What it does |
+| --- | --- |
+| [IRIS](https://github.com/p0l4ris06/iris-releases) | A local-first app for searching notes and conversations on your computer. [Get IRIS](https://github.com/p0l4ris06/iris-releases/releases). |
+| [Oddsmatcher](https://github.com/p0l4ris06/oddsmatcher) | A Python matched-betting and arbitrage rating engine. It combines licensed bookmaker odds with exchange APIs, reconciles fixture and selection names, and calculates qualifying-bet and free-bet ratings. |
+| [Vault Reconstruct](https://github.com/p0l4ris06/Obsidian-Vault-Reconstruct-Zettelkasten) | An Obsidian vault reconstruction and improvement toolkit, with note maintenance, Zettelkasten workflows, and local RAG research grounded in external sources. |
 
-## 🛠️ Tools & Technologies
+## Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,bash,vscode,python,javascript,typescript,nodejs,html,css&perline=6" />
-</p>
+Python · Rust · PowerShell · SQLite · API integrations
 
-## 📊 GitHub Activity
+## Verify IRIS releases
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=p0l4ris06&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=p0l4ris06&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
+IRIS publishes a [Minisign public key](https://github.com/p0l4ris06/iris-releases/blob/main/iris-release.pub) with key ID `71855E07D3179756`. To verify a download, follow the [IRIS release verification instructions](https://github.com/p0l4ris06/iris-releases#check-the-signature-as-well-recommended): verify the signed `SHA256SUMS` file with the public key, then check the downloaded file against its checksum.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=p0l4ris06&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=p0l4ris06&theme=tokyonight&no-frame=true&row=1&column=7" />
-</p>
-
-## 🌐 Connect
-
-<p align="center">
-  <a href="https://github.com/p0l4ris06">
-    <img src="https://img.shields.io/badge/GitHub-p0l4ris06-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-## IRIS release signing
-Key ID: 71855E07D3179756
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:090979,100:00d4ff" />
-</div>
+[Explore all repositories](https://github.com/p0l4ris06?tab=repositories)
